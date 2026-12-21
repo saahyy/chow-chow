@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 2vw;
+    font-size: 1.5vw;
+    line-height: 1.5;
+}
+
+mark {
+    background-color: yellow;
+}
+
+@media screen and (min-width: 901px) and (max-width: 1200px) {
+    body {
+        font-size: 3vw;
+    }
+
+    mark {
+        padding: 0 0.5vw;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    body {
+        font-size: 6vw;
+    }
+
+    mark {
+        padding: 0 1vw;
+        font-weight: bold;
+    }
+}
